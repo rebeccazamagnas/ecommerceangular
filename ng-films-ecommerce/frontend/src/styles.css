@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --card: 255 255 255;
+  --bg: 247 248 250;
+}
+
+body { background: rgb(var(--bg)); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu; }
+.card { @apply bg-white rounded-2xl shadow-soft p-4 transition hover:-translate-y-0.5 hover:shadow-xl; }
+.btn { @apply px-3 py-2 rounded-xl font-medium shadow-sm hover:opacity-90 transition; }
+.btn-primary { @apply bg-blue-600 text-white; }
+.btn-outline { @apply border border-gray-300 bg-white; }
+.icon-btn { @apply inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-gray-200; }
+.header { @apply sticky top-0 z-20 bg-white/80 backdrop-blur border-b border-gray-100; }
+.grid-catalog { @apply grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4; }
+input, select, textarea { @apply w-full rounded-xl border border-gray-300 px-3 py-2 focus:outline-none focus:ring focus:ring-blue-200; }
+label { @apply text-sm font-medium text-gray-700; }
+nav a.active { @apply font-semibold text-blue-700; }
+.badge { @apply inline-block text-xs px-2 py-1 rounded-full bg-gray-100; }

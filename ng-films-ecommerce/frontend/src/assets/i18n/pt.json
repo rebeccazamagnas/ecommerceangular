@@ -1,0 +1,30 @@
+{
+  "nav": { "catalog": "Catálogo", "cart": "Carrinho", "login": "Entrar", "logout": "Sair" },
+  "catalog": {
+    "title": "Catálogo de Filmes",
+    "addToCart": "Adicionar ao carrinho",
+    "created": "Criado em",
+    "deleteTitle": "Remover item",
+    "deleteMsg": "Tem certeza que deseja remover este item? Esta ação não pode ser desfeita."
+  },
+  "auth": {
+    "login": "Entrar",
+    "register": "Criar conta",
+    "name": "Nome",
+    "email": "E-mail",
+    "password": "Senha",
+    "noAccount": "Não tem conta? Cadastre-se"
+  },
+  "movie": {
+    "new": "Novo Filme",
+    "edit": "Editar Filme",
+    "title": "Título",
+    "description": "Descrição",
+    "price": "Preço",
+    "stock": "Estoque",
+    "image": "Imagem",
+    "preview": "Pré-visualização"
+  },
+  "cart": { "title": "Seu carrinho", "empty": "Seu carrinho está vazio." },
+  "common": { "create": "Criar", "save": "Salvar", "cancel": "Cancelar", "confirm": "Confirmar" }
+}

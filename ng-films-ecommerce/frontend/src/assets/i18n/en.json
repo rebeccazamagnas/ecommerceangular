@@ -1,0 +1,30 @@
+{
+  "nav": { "catalog": "Catalog", "cart": "Cart", "login": "Login", "logout": "Logout" },
+  "catalog": {
+    "title": "Movies Catalog",
+    "addToCart": "Add to cart",
+    "created": "Created at",
+    "deleteTitle": "Remove item",
+    "deleteMsg": "Are you sure you want to delete this item? This action cannot be undone."
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "noAccount": "No account? Sign up"
+  },
+  "movie": {
+    "new": "New Movie",
+    "edit": "Edit Movie",
+    "title": "Title",
+    "description": "Description",
+    "price": "Price",
+    "stock": "Stock",
+    "image": "Image",
+    "preview": "Preview"
+  },
+  "cart": { "title": "Your cart", "empty": "Your cart is empty." },
+  "common": { "create": "Create", "save": "Save", "cancel": "Cancel", "confirm": "Confirm" }
+}
