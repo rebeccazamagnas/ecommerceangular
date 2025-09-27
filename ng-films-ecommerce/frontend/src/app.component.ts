@@ -14,6 +14,10 @@ import { TranslateService, TranslateModule } from '@ngx-translate/core';
       <a routerLink="/" class="text-xl font-extrabold">🎬 NG Films</a>
       <nav class="flex items-center gap-4">
         <a routerLink="/" routerLinkActive="active">{{ 'nav.catalog' | translate }}</a>
+        <a *ngIf="auth.isAdmin()" routerLink="/admin/movies/new" class="btn btn-primary">
+  + {{ 'movie.new' | translate }}
+</a>
+
         <a *ngIf="auth.isLoggedIn()" routerLink="/cart" routerLinkActive="active">{{ 'nav.cart' | translate }}</a>
         <button class="icon-btn" (click)="switchLang()">{{ currentLang | uppercase }}</button>
         <button *ngIf="!auth.isLoggedIn()" class="btn btn-primary" routerLink="/auth/login">{{ 'nav.login' | translate }}</button>
