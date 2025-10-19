@@ -53,8 +53,8 @@ Permite visualizar um catálogo de filmes, adicionar ao carrinho, realizar compr
 
 ### 1) Clone o repositório
 ```bash
-git clone https://github.com/seu-usuario/ng-films.git
-cd ng-films
+git clone https://github.com/rebeccazamagnas/ecommerceangular.git
+cd ecommerceangular
 ```
 
 ### 2) Rodando o Backend
@@ -77,7 +77,9 @@ npm start
 
 ## 👩‍💻 Usuários e Perfis
 
-- Usuário **admin** pode criar, editar e remover filmes
+- Usuário **admin** pode criar, editar e remover filmes. Para admin usar as seguintes credenciais:
+- email: admin@films.local
+- senha: admin123
 - Usuário comum pode apenas visualizar catálogo e comprar
 
 
